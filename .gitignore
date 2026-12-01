@@ -1,0 +1,6 @@
+.godot/
+tests/out/
+.DS_Store
+*.tmp
+/build/
+/build.cfg

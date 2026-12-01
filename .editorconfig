@@ -1,0 +1,19 @@
+# Tells editors how the files of the project are indented, so that none of
+# them rewrites a file in its own way (https://editorconfig.org). Godot's own
+# editor does not read this: set it to spaces (Editor Settings > Text Editor >
+# Behavior > Indent > Type).
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+
+# GDScript and shaders: four spaces.
+[*.{gd,gdshader}]
+indent_style = space
+indent_size = 4
+
+# Shell scripts: four spaces.
+[*.sh]
+indent_style = space
+indent_size = 4

@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/enemies/mine.gd" id="1"]
+[ext_resource type="Script" path="res://game/components/health.gd" id="2"]
+[ext_resource type="Script" path="res://game/components/gravity_receiver.gd" id="3"]
+
+[sub_resource type="PhysicsMaterial" id="material"]
+friction = 0.2
+bounce = 0.2
+
+[sub_resource type="CircleShape2D" id="shape"]
+radius = 5.0
+
+[node name="Mine" type="RigidBody2D"]
+collision_layer = 16
+collision_mask = 23
+mass = 1.0
+physics_material_override = SubResource("material")
+script = ExtResource("1")
+kind = "mine"
+contact_damage = 0.0
+drag = 3.0
+counts_as_kill = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("shape")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="."]
+
+[node name="Health" type="Node" parent="."]
+script = ExtResource("2")
+max_hp = 1.0
+
+[node name="GravityReceiver" type="Node" parent="."]
+script = ExtResource("3")
+factor = 1.0

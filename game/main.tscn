@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://h32rkhuc84ck"]
+
+[ext_resource type="Script" uid="uid://bf5jlq7gvlh3c" path="res://game/main.gd" id="1"]
+[ext_resource type="Script" uid="uid://cgts7x6vthnyy" path="res://game/ui/tuning_panel.gd" id="2"]
+[ext_resource type="Script" uid="uid://cji2en4ms6crt" path="res://game/ui/menu_screen.gd" id="3"]
+[ext_resource type="Script" uid="uid://vmm8e0sk7qnq" path="res://game/ui/shop_screen.gd" id="4"]
+[ext_resource type="Script" uid="uid://df6us2nnf2i8m" path="res://game/ui/pause_menu.gd" id="5"]
+[ext_resource type="Script" uid="uid://641a8vyb1wuh" path="res://game/ui/vhs_overlay.gd" id="6"]
+[ext_resource type="Shader" uid="uid://bn6xxp4tjm78j" path="res://game/ui/vhs_overlay.gdshader" id="7"]
+[ext_resource type="Script" uid="uid://dggyvg6bgvkah" path="res://game/ui/controls_screen.gd" id="8"]
+[ext_resource type="Script" uid="uid://j8bcbm5fr0qf" path="res://game/ui/highscore_screen.gd" id="9"]
+[ext_resource type="PackedScene" uid="uid://b3sbvba7ity81" path="res://game/ui/comic_intro.tscn" id="10"]
+[ext_resource type="Script" uid="uid://e211maoebnxo" path="res://game/ui/splash.gd" id="11"]
+[ext_resource type="PackedScene" uid="uid://dk455cwi3rgoc" path="res://game/ui/prologue.tscn" id="12"]
+[ext_resource type="Script" uid="uid://d1f0ek8rebimm" path="res://game/ui/field_guide.gd" id="13"]
+
+[sub_resource type="ShaderMaterial" id="vhs_material"]
+shader = ExtResource("7")
+shader_parameter/screen_size = Vector2(640, 400)
+shader_parameter/strength = 1.0
+shader_parameter/line_period = 5.0
+shader_parameter/grain_rate = 24.0
+
+[node name="Main" type="Node" unique_id=1436567193]
+process_mode = 3
+script = ExtResource("1")
+
+[node name="ScreenLayer" type="CanvasLayer" parent="." unique_id=2013245535]
+layer = 5
+
+[node name="MenuScreen" type="Node2D" parent="ScreenLayer" unique_id=409841502]
+visible = false
+script = ExtResource("3")
+
+[node name="ShopScreen" type="Node2D" parent="ScreenLayer" unique_id=2124346530]
+visible = false
+script = ExtResource("4")
+
+[node name="PauseMenu" type="Node2D" parent="ScreenLayer" unique_id=1137603972]
+visible = false
+script = ExtResource("5")
+
+[node name="ControlsScreen" type="Node2D" parent="ScreenLayer" unique_id=1734920581]
+visible = false
+script = ExtResource("8")
+
+[node name="FieldGuide" type="Node2D" parent="ScreenLayer" unique_id=280650544]
+visible = false
+script = ExtResource("13")
+
+[node name="HighscoreScreen" type="Node2D" parent="ScreenLayer" unique_id=1298443076]
+visible = false
+script = ExtResource("9")
+
+[node name="ComicIntro" parent="ScreenLayer" unique_id=1017151759 instance=ExtResource("10")]
+visible = false
+
+[node name="Prologue" parent="ScreenLayer" unique_id=627694136 instance=ExtResource("12")]
+visible = false
+
+[node name="Splash" type="Node2D" parent="ScreenLayer" unique_id=152175003]
+visible = false
+script = ExtResource("11")
+
+[node name="VhsLayer" type="CanvasLayer" parent="." unique_id=1587203641]
+layer = 7
+
+[node name="VhsOverlay" type="ColorRect" parent="VhsLayer" unique_id=904517326]
+material = SubResource("vhs_material")
+offset_right = 640.0
+offset_bottom = 400.0
+mouse_filter = 2
+script = ExtResource("6")
+
+[node name="FadeLayer" type="CanvasLayer" parent="." unique_id=671961507]
+layer = 8
+
+[node name="Fade" type="ColorRect" parent="FadeLayer" unique_id=168234080]
+offset_right = 640.0
+offset_bottom = 400.0
+mouse_filter = 2
+color = Color(0.043, 0.039, 0.078, 0)
+
+[node name="TuningLayer" type="CanvasLayer" parent="." unique_id=110970516]
+layer = 10
+
+[node name="TuningPanel" type="PanelContainer" parent="TuningLayer" unique_id=525249896]
+visible = false
+offset_left = 288.0
+offset_top = 8.0
+offset_right = 632.0
+offset_bottom = 392.0
+script = ExtResource("2")

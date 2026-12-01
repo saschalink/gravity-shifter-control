@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/props/canister.gd" id="1"]
+[ext_resource type="Script" path="res://game/components/health.gd" id="2"]
+[ext_resource type="Script" path="res://game/components/gravity_receiver.gd" id="3"]
+
+[sub_resource type="PhysicsMaterial" id="material"]
+friction = 0.4
+bounce = 0.1
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(9, 12)
+
+[node name="Canister" type="RigidBody2D"]
+collision_layer = 2
+collision_mask = 23
+mass = 1.2
+physics_material_override = SubResource("material")
+script = ExtResource("1")
+look = 0
+sheet = &"canister"
+debris = &"rock"
+fragility = 0.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("shape")
+
+[node name="Health" type="Node" parent="."]
+script = ExtResource("2")
+max_hp = 2.0
+
+[node name="GravityReceiver" type="Node" parent="."]
+script = ExtResource("3")

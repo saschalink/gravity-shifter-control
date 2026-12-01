@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dk455cwi3rgoc"]
+
+[ext_resource type="Script" uid="uid://dih2ikaim0017" path="res://game/ui/prologue.gd" id="1"]
+[ext_resource type="Shader" uid="uid://qq2fp6ve824p" path="res://game/ui/crt_overlay.gdshader" id="2"]
+
+[sub_resource type="ShaderMaterial" id="tube_material"]
+shader = ExtResource("2")
+shader_parameter/size = Vector2(628, 370)
+shader_parameter/corner = 18.0
+shader_parameter/line_period = 3.0
+shader_parameter/line_dark = 0.38
+shader_parameter/vignette = 0.62
+shader_parameter/hum = 0.07
+shader_parameter/hum_period = 7.0
+shader_parameter/glare = 0.045
+shader_parameter/light = 1.0
+
+[node name="Prologue" type="Node2D" unique_id=82935866]
+script = ExtResource("1")
+text = "SOON AFTER WE OPENED UP SPACE, MEGA-CORPORATIONS TOOK OVER FOR GOOD. THE RACE FOR RAW MATERIALS ON THE REMOTEST PLANETS SHOOK EVERY SOCIETY ON EARTH IN RECORD TIME.
+
+WHAT MADE IT POSSIBLE WAS POWER WARP TECHNOLOGY. PURNELL-JOHANSSEN RESONANCE FIELDS LET US WARP FROM PLANET TO PLANET THROUGH DIMENSIONAL GATES.
+
+THIS TECHNOLOGY CHANGED EVERYTHING. WE FEARED NUCLEAR WEAPONS, WE FEARED ARTIFICIAL INTELLIGENCE — BUT IT WAS THIS INVENTION THAT BROUGHT HUMANITY TO THE BRINK OF THE ABYSS..."
+
+[node name="Tube" type="ColorRect" parent="." unique_id=1590760912]
+material = SubResource("tube_material")
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 634.0
+offset_bottom = 376.0
+mouse_filter = 2

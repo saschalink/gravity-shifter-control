@@ -1,0 +1,166 @@
+[gd_resource type="Resource" script_class="Phrasebook" format=3 uid="uid://4qt2qvljnxos"]
+
+[ext_resource type="Script" uid="uid://dqb1ebuhh56e1" path="res://game/ui/phrasebook.gd" id="1"]
+[ext_resource type="Script" uid="uid://c7yldkt18u5g4" path="res://game/ui/phrases.gd" id="2"]
+
+[sub_resource type="Resource" id="static"]
+resource_name = "static"
+script = ExtResource("2")
+kind = "static"
+texts = PackedStringArray("BzZT", "KRrT", "KsSt", "BzZz")
+
+[sub_resource type="Resource" id="ask"]
+resource_name = "ask"
+script = ExtResource("2")
+kind = "ask"
+texts = PackedStringArray("...JUNCTION AHEAD...{s}...WHICH WAY...OVER", "{s}...FORK AHEAD...ADVISE...OVER", "...PATH SPLITS...{s}...YOUR CALL", "...WHERE TO...{s}...COME IN", "{s}...NEED DIRECTIO...{s}...OVER")
+
+[sub_resource type="Resource" id="dead_end_ask"]
+resource_name = "dead end ask"
+script = ExtResource("2")
+kind = "dead_end_ask"
+texts = PackedStringArray("...DEAD END...{s}...WHICH WAY NOW", "{s}...DEAD END THERE...ADVISE...OVER", "...THAT WAS A DEAD END...{s}...WHERE TO")
+
+[sub_resource type="Resource" id="understood"]
+resource_name = "understood"
+script = ExtResource("2")
+kind = "understood"
+texts = PackedStringArray("COPY...%s...OVER", "ROGER...{s}...%s", "%s...{s}...COPY THAT", "...READ YOU...%s...OUT")
+
+[sub_resource type="Resource" id="misheard"]
+resource_name = "misheard"
+script = ExtResource("2")
+kind = "misheard"
+texts = PackedStringArray("%s...DID I GET THAT RIGHT? OKAY!", "{s}...SAY AGAIN...%s? OKAY, %s.", "...BROKE UP...%s, YES? COPY", "{s}...HEARD %s...GOING...OVER", "%s?...{s}...IF YOU SAY SO")
+
+[sub_resource type="Resource" id="alone"]
+resource_name = "alone"
+script = ExtResource("2")
+kind = "alone"
+texts = PackedStringArray("...NO SIGNAL...{s}...TRYING %s", "{s}...NOTHING...GOING %s...OVER", "...ONLY STATIC...%s IT IS", "{s}...ON MY OWN...%s")
+
+[sub_resource type="Resource" id="dead_end"]
+resource_name = "dead end"
+script = ExtResource("2")
+kind = "dead_end"
+texts = PackedStringArray("...DEAD END...{s}...TURNING BACK", "{s}...DEAD END AHEAD...GOING BACK", "...SENSOR SHOWS DEAD END...{s}...BACK", "{s}...NO WAY ON...DEAD END...OVER")
+
+[sub_resource type="Resource" id="chatter"]
+resource_name = "chatter"
+script = ExtResource("2")
+texts = PackedStringArray("...RECEPT...{s}...EAK", "{s}...STILL READ...ING ME...", "...QUIET DOWN HERE...{s}", "{s}...ANYONE...OVER", "...CAN YOU...{s}...EAR ME", "...SUIT HOLDS...{s}...FINE", "{s}...DARK IN HERE...{s}")
+
+[sub_resource type="Resource" id="low_oxygen"]
+resource_name = "low oxygen"
+script = ExtResource("2")
+kind = "low_oxygen"
+texts = PackedStringArray("...AIR...{s}...LOW...", "{s}...OXYG...RUNNING OUT", "...NEED AIR...{s}...OVER")
+
+[sub_resource type="Resource" id="tip"]
+resource_name = "tip"
+script = ExtResource("2")
+kind = "tip"
+texts = PackedStringArray("{s}...WALK WITH THE FIELD AND YOU GO FASTER...OVER", "...TIME LEFT AT THE EXIT HEALS YOU...{s}...DON\'T DAWDLE", "...NOOKS BESIDE THE PATH ARE YOUR ARSENAL...{s}...OVER", "{s}...DEAD ENDS HOLD THE GOOD STUFF...IF THE CLOCK ALLOWS", "...MINES ARM ONCE THEY MOVE...{s}...THROW THEM AWAY...OVER", "...CRATE IN THE WAY...{s}...PULSE IT CLEAR OR LOSE TIME", "...I WILL KEEP THE SHIFTER AHEAD OF YOU...{s}...USUALLY A GOOD TACTIC", "{s}...THE SHIFTER HAS PLENTY OF BATTERY...I WILL HELP AS OFTEN AS I CAN", "...OXYGEN WILL LIKELY BE YOUR BIGGEST PROBLEM AT FIRST...{s}...OVER")
+
+[sub_resource type="Resource" id="tip_2"]
+resource_name = "tip from level 2"
+script = ExtResource("2")
+kind = "tip"
+texts = PackedStringArray("{s}...DRIFTERS HATE WALLS...PULL THEM IN AND SLAM...OVER", "{s}...PIN A CREATURE TO THE WALL WITH A CRATE...IT CRUSHES", "...STASIS FREEZES THEM...{s}...HITS STILL COUNT...STRIKE NOW", "...ITEMS ONLY WORK IN A SLOT...{s}...CHECK THE SHOP...OVER", "{s}...SLOT EXTENSION STACKS ITEMS OF A KIND...SEE THE SHOP", "...CHECK YOUR LOADOUT IN THE SHOP...{s}...OVER", "{s}...CHECK YOUR LOADOUT...IT CAN SAVE YOUR LIFE", "...RAISE THE SHIELD AS LATE AS YOU CAN...{s}...IT ONLY HITS WHAT IS CLOSE", "{s}...PREFER THE SHIELD WHEN YOU CAN...IT RECHARGES EVERY LEVEL", "...BATTERY POWERS SHIFTER AND SHIELD...{s}...WATCH BATTERY CHARGE...OVER")
+from_level = 2
+
+[sub_resource type="Resource" id="tip_no_map"]
+resource_name = "tip without a map"
+script = ExtResource("2")
+kind = "tip_no_map"
+texts = PackedStringArray("...BUY A MAP AND WE CAN TELL YOU MORE...{s}...SHOP...OVER")
+from_level = 2
+
+[sub_resource type="Resource" id="tip_3"]
+resource_name = "tip from level 3"
+script = ExtResource("2")
+kind = "tip"
+texts = PackedStringArray("{s}...CANISTERS BLOW ON IMPACT...THROW THEM FAR FROM YOU", "{s}...I WILL TRY TO DRAG GUARDS ASIDE WITH THE PULSE...THEY ARE TOUGH")
+from_level = 3
+
+[sub_resource type="Resource" id="exit"]
+resource_name = "exit"
+script = ExtResource("2")
+kind = "exit"
+texts = PackedStringArray("...CONTROL HERE...{s}...THE EXIT LIES %s OF YOU...OVER", "{s}...SCANS PUT THE EXIT %s...GOOD LUCK")
+
+[sub_resource type="Resource" id="far"]
+resource_name = "far"
+script = ExtResource("2")
+kind = "far"
+texts = PackedStringArray("...LONG WAY TO THE EXIT...{s}...PACE YOURSELF...OVER")
+
+[sub_resource type="Resource" id="near"]
+resource_name = "near"
+script = ExtResource("2")
+kind = "near"
+texts = PackedStringArray("{s}...THE EXIT IS CLOSE...DON\'T DAWDLE")
+
+[sub_resource type="Resource" id="upgrade"]
+resource_name = "upgrade"
+script = ExtResource("2")
+kind = "upgrade"
+texts = PackedStringArray("{s}...EQUIPMENT SIGNATURE %s OF YOU...{s}...COULD BE USEFUL")
+
+[sub_resource type="Resource" id="weapon"]
+resource_name = "weapon"
+script = ExtResource("2")
+kind = "weapon"
+texts = PackedStringArray("...A WEAPON LIES ON YOUR PATH...{s}...PICK IT UP")
+
+[sub_resource type="Resource" id="medkit"]
+resource_name = "medkit"
+script = ExtResource("2")
+kind = "medkit"
+texts = PackedStringArray("{s}...MEDICAL SUPPLIES %s OF YOU...OVER", "...A MEDKIT LIES %s...{s}...IF YOU NEED IT")
+
+[sub_resource type="Resource" id="blank"]
+resource_name = "blank"
+script = ExtResource("2")
+kind = "blank"
+texts = PackedStringArray("...CONTROL HERE...{s}...NOTHING ON THE SCAN...GOOD LUCK")
+
+[sub_resource type="Resource" id="warp"]
+resource_name = "warp"
+script = ExtResource("2")
+kind = "warp"
+texts = PackedStringArray("WAIT A SECOND...THAT\'S NO MOON.", "PREPARE FOR LUDICROUS SPEED!", "TRAVELING THROUGH HYPERSPACE AIN\'T LIKE DRILLING HOLES, ASTRONAUT!", "LOOK AT YOU, ASTRONAUT: A PATHETIC CREATURE OF MEAT AND BONE, PANTING AND SWEATING AS YOU RUN THROUGH MY CORRIDORS.", "SO LONG, AND THANKS FOR ALL THE FISH!")
+
+[sub_resource type="Resource" id="warp_jupiter"]
+resource_name = "warp jupiter"
+script = ExtResource("2")
+kind = "warp"
+texts = PackedStringArray("WOW, IT\'S FULL OF STARS!", "ALL THESE WORLDS ARE OURS, EXCEPT EUROPA. WE SHOULD NOT ATTEMPT TO LAND THERE.")
+planet = "jupiter"
+
+[sub_resource type="Resource" id="warp_mars"]
+resource_name = "warp mars"
+script = ExtResource("2")
+kind = "warp"
+texts = PackedStringArray("ACK! ACK! ACK!", "I CAN SEE THE WATNEY TRIANGLE FROM UP HERE.", "MARS SHOULDN\'T BE CONSIDERED FOR RAISING KIDS (BECAUSE: NOT KIND).")
+planet = "mars"
+
+[sub_resource type="Resource" id="Resource_dyomm"]
+resource_name = "warp neptune pluto"
+script = ExtResource("2")
+kind = "warp"
+texts = PackedStringArray("IF OUR SOLAR SYSTEM WERE A GAME, PLUTO WOULD BE THE TUTORIAL.", "SAY GOODBYE TO THE NON-PLANET.")
+planet = "neptune"
+metadata/_custom_type_script = "uid://c7yldkt18u5g4"
+
+[sub_resource type="Resource" id="Resource_goua7"]
+resource_name = "warp uranus"
+script = ExtResource("2")
+kind = "warp"
+texts = PackedStringArray("URANUS. YES, WE HAVE HEARD THEM ALL.", "ENTERING URANUS. CONTROL, STOP GIGGLING.", "URANUS AHEAD. PLEASE KEEP THE JOKES TO YOURSELF.")
+planet = "uranus"
+metadata/_custom_type_script = "uid://c7yldkt18u5g4"
+
+[resource]
+script = ExtResource("1")
+phrases = Array[ExtResource("2")]([SubResource("static"), SubResource("ask"), SubResource("dead_end_ask"), SubResource("understood"), SubResource("misheard"), SubResource("alone"), SubResource("dead_end"), SubResource("chatter"), SubResource("low_oxygen"), SubResource("tip"), SubResource("tip_2"), SubResource("tip_3"), SubResource("tip_no_map"), SubResource("exit"), SubResource("far"), SubResource("near"), SubResource("upgrade"), SubResource("weapon"), SubResource("medkit"), SubResource("blank"), SubResource("warp"), SubResource("warp_jupiter"), SubResource("warp_mars"), SubResource("Resource_dyomm"), SubResource("Resource_goua7")])
